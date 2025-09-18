@@ -1,0 +1,36 @@
+import type { Job } from "@/types"
+
+export const mockJobs: Job[] = [
+  {
+    id: "1",
+    posterId: "1",
+    title: "Barista - Part Time",
+    company: "Cafe Luna",
+    city: "Melbourne",
+    suburb: "Carlton",
+    payMin: 22,
+    payMax: 25,
+    payCurrency: "AUD",
+    type: "Part-time",
+    description: "Looking for a friendly barista to join our team. Coffee experience preferred but training provided.",
+    contact: "manager@cafeluna.com.au",
+    status: "active",
+    createdAt: "2024-01-18T10:00:00Z",
+  },
+  {
+    id: "2",
+    posterId: "2",
+    title: "Retail Assistant",
+    company: "Student Books Co",
+    city: "Sydney",
+    suburb: "Newtown",
+    payMin: 21,
+    payMax: 23,
+    payCurrency: "AUD",
+    type: "Casual",
+    description: "Casual retail position perfect for students. Flexible hours around your study schedule.",
+    applyUrl: "https://studentbooks.com.au/careers",
+    status: "active",
+    createdAt: "2024-01-17T14:30:00Z",
+  },
+]

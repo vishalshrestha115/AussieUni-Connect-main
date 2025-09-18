@@ -1,0 +1,43 @@
+import type { User } from "@/types"
+
+export const mockUsers: (User & { email: string; password: string })[] = [
+  {
+    id: "1",
+    name: "Sarah Chen",
+    username: "sarahc",
+    email: "sarah.chen@email.com",
+    password: "password123",
+    avatarUrl: "/asian-woman-student.png",
+    country: "Singapore",
+    city: "Melbourne",
+    universityId: "1",
+    studyLevel: "Masters",
+    interests: ["Computer Science", "Photography", "Hiking"],
+  },
+  {
+    id: "2",
+    name: "Raj Patel",
+    username: "rajp",
+    email: "raj.patel@email.com",
+    password: "password123",
+    avatarUrl: "/indian-student.png",
+    country: "India",
+    city: "Sydney",
+    universityId: "2",
+    studyLevel: "Bachelor",
+    interests: ["Engineering", "Cricket", "Cooking"],
+  },
+  {
+    id: "3",
+    name: "Emma Johnson",
+    username: "emmaj",
+    email: "emma.johnson@email.com",
+    password: "password123",
+    avatarUrl: "/blonde-student.png",
+    country: "Canada",
+    city: "Brisbane",
+    universityId: "3",
+    studyLevel: "PhD",
+    interests: ["Biology", "Surfing", "Music"],
+  },
+]

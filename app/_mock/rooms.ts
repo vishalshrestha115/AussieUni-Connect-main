@@ -1,0 +1,38 @@
+import type { Room } from "@/types"
+
+export const mockRooms: Room[] = [
+  {
+    id: "1",
+    posterId: "1",
+    type: "Room",
+    city: "Melbourne",
+    suburb: "Carlton",
+    rentWeekly: 280,
+    bond: 1120,
+    furnished: true,
+    moveInDate: "2024-02-01",
+    minStayWeeks: 12,
+    description: "Cozy furnished room in shared house. 5 min walk to University of Melbourne. Great housemates!",
+    photos: ["/furnished-bedroom.png", "/shared-kitchen.png"],
+    contact: "sarah.melbourne@email.com",
+    status: "active",
+    createdAt: "2024-01-19T16:00:00Z",
+  },
+  {
+    id: "2",
+    posterId: "2",
+    type: "EntirePlace",
+    city: "Sydney",
+    suburb: "Ultimo",
+    rentWeekly: 450,
+    bond: 1800,
+    furnished: false,
+    moveInDate: "2024-02-15",
+    minStayWeeks: 26,
+    description: "Modern 1BR apartment near UTS. Unfurnished but great location and amenities.",
+    photos: ["/modern-apartment-living-room.png"],
+    contact: "+61 400 123 456",
+    status: "active",
+    createdAt: "2024-01-18T11:30:00Z",
+  },
+]
