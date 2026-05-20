@@ -7,6 +7,7 @@ import { ThemeProvider } from "@/components/theme-provider"
 import { NavBar } from "@/components/navbar"
 import { Toaster } from "@/components/ui/toaster"
 import { TopProgress } from "@/components/top-progress"
+import { Analytics } from "@vercel/analytics/next"
 
 export const metadata: Metadata = {
   title: "AU Stuverse",
@@ -41,6 +42,7 @@ html {
           </div>
           <Toaster />
         </ThemeProvider>
+        <Analytics />
       </body>
     </html>
   )
